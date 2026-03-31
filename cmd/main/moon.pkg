@@ -1,0 +1,7 @@
+// import {
+//   "username/mo" @lib,
+// }
+
+options(
+  "is-main": true,
+)
